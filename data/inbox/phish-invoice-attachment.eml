@@ -1,0 +1,36 @@
+Return-Path: <accounts@invoices-portal.test>
+Received: from invoices-portal.test (invoices-portal.test [203.0.113.200])
+	by mx.inbox.example with ESMTPS id C3B2A1
+	for <asha@inbox.example>; Mon, 07 Dec 2026 14:12:33 +0530
+Authentication-Results: mx.inbox.example;
+	spf=none smtp.mailfrom=invoices-portal.test;
+	dkim=none;
+	dmarc=none header.from=invoices-portal.test
+From: "Accounts Team" <accounts@invoices-portal.test>
+To: Asha <asha@inbox.example>
+Subject: Overdue invoice INV-20481: final notice
+Date: Mon, 07 Dec 2026 14:12:30 +0530
+Message-ID: <inv-20481@invoices-portal.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="workora-practice-1"
+
+--workora-practice-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Customer,
+
+Invoice INV-20481 is overdue. Open the attached invoice today to avoid a late fee and legal
+action.
+
+Accounts Team
+
+--workora-practice-1
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-20481.pdf.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+PHA+UHJhY3RpY2UgYXR0YWNobWVudCBmb3IgYSBXb3Jrb3JhIHRhc2s6IHRoZXJlIGlzIG5vdGhpbmcgaGVyZS48L3A+PC9ib2R5PjwvaHRtbD4K
+
+--workora-practice-1--

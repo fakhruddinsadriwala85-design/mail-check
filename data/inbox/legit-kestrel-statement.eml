@@ -1,0 +1,46 @@
+Return-Path: <bounce-7731@mail.kestrelbank.example>
+Received: from mail.kestrelbank.example (mail.kestrelbank.example [198.51.100.20])
+	by mx.inbox.example with ESMTPS id 7A1F20
+	for <asha@inbox.example>; Tue, 01 Dec 2026 08:02:11 +0530
+Authentication-Results: mx.inbox.example;
+	spf=pass smtp.mailfrom=mail.kestrelbank.example;
+	dkim=pass header.d=kestrelbank.example;
+	dmarc=pass header.from=kestrelbank.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=kestrelbank.example; s=mail2026;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: Kestrel Bank <statements@kestrelbank.example>
+To: Asha <asha@inbox.example>
+Subject: Your November statement is ready
+Date: Tue, 01 Dec 2026 08:02:09 +0530
+Message-ID: <st-20261201-7731@kestrelbank.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="workora-practice-1"
+
+--workora-practice-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Asha,
+
+Your statement for November 2026 is ready. Open the Kestrel Bank app, or sign in at
+https://www.kestrelbank.example, to see it.
+
+We never ask for your password, PIN or OTP by email.
+
+Kestrel Bank
+
+--workora-practice-1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<html><body>
+<p>Hello Asha,</p>
+<p>Your statement for November 2026 is ready. Open the Kestrel Bank app, or sign in at <a href="https://www.kestrelbank.example/statements">www.kestrelbank.example</a>, to see it.</p>
+<p>We never ask for your password, PIN or OTP by email.</p>
+<p>Kestrel Bank</p>
+</body></html>
+
+--workora-practice-1--

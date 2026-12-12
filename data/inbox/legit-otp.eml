@@ -1,0 +1,24 @@
+Return-Path: <otp@kestrelbank.example>
+Received: from mail.kestrelbank.example (mail.kestrelbank.example [198.51.100.20])
+	by mx.inbox.example with ESMTPS id D0E1F2
+	for <asha@inbox.example>; Mon, 07 Dec 2026 15:01:02 +0530
+Authentication-Results: mx.inbox.example;
+	spf=pass smtp.mailfrom=kestrelbank.example;
+	dkim=pass header.d=kestrelbank.example;
+	dmarc=pass header.from=kestrelbank.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=kestrelbank.example; s=mail2026;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: Kestrel Bank <otp@kestrelbank.example>
+To: Asha <asha@inbox.example>
+Subject: Your one-time code
+Date: Mon, 07 Dec 2026 15:01:00 +0530
+Message-ID: <otp-990213@kestrelbank.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Your Kestrel Bank one-time code is 482913. It expires in 10 minutes.
+
+Do not share this code with anyone, including Kestrel Bank staff.

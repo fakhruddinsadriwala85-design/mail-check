@@ -1,0 +1,32 @@
+Return-Path: <anita.rao.principal@freemail.test>
+Received: from out.freemail.test (out.freemail.test [198.51.100.150])
+	by mx.inbox.example with ESMTPS id D4F5A6
+	for <asha@inbox.example>; Mon, 07 Dec 2026 11:02:44 +0530
+Authentication-Results: mx.inbox.example;
+	spf=pass smtp.mailfrom=freemail.test;
+	dkim=pass header.d=freemail.test;
+	dmarc=pass header.from=freemail.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=freemail.test; s=fm2026;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: "Dr Anita Rao, Principal" <anita.rao.principal@freemail.test>
+To: Asha <asha@inbox.example>
+Reply-To: anita.principal.office@freemail.test
+Subject: Quick favour - are you free?
+Date: Mon, 07 Dec 2026 11:02:40 +0530
+Message-ID: <fm-88231-q@freemail.test>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi,
+
+I am in a meeting and cannot take calls. I need you to buy six ₹2,000 gift cards for a student
+event today. Keep this confidential until I announce it.
+
+Scratch the cards and send me the codes by email within the hour. I will pay you
+back.
+
+Anita Rao
+Principal

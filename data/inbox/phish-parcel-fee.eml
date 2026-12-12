@@ -1,0 +1,46 @@
+Return-Path: <bounce@bulkmailer.test>
+Received: from bulkmailer.test (bulkmailer.test [198.51.100.99])
+	by mx.inbox.example with ESMTPS id B7E2A0
+	for <asha@inbox.example>; Thu, 03 Dec 2026 10:15:30 +0530
+Authentication-Results: mx.inbox.example;
+	spf=softfail smtp.mailfrom=bulkmailer.test;
+	dkim=pass header.d=bulkmailer.test;
+	dmarc=none header.from=parcelo-delivery.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=bulkmailer.test; s=bulk1;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: "Parcelo Delivery" <noreply@parcelo-delivery.test>
+To: Asha <asha@inbox.example>
+Subject: Your parcel is on hold: pay ₹29 to release it
+Date: Thu, 03 Dec 2026 10:15:21 +0530
+Message-ID: <hold-55120@parcelo-delivery.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="workora-practice-1"
+
+--workora-practice-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hello,
+
+Your parcel could not be delivered because a customs fee of ₹29 is unpaid. Pay the fee within
+24 hours or the parcel will be returned to the sender.
+
+Pay now: http://203.0.113.45/parcelo/pay
+
+Parcelo Delivery
+
+--workora-practice-1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+<html><body>
+<p>Hello,</p>
+<p>Your parcel could not be delivered because a customs fee of ₹29 is unpaid. Pay the fee within 24 hours or the parcel will be returned to the sender.</p>
+<p><a href="http://203.0.113.45/parcelo/pay">Pay now</a></p>
+<p>Parcelo Delivery</p>
+</body></html>
+
+--workora-practice-1--

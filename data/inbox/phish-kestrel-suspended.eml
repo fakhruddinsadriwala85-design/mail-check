@@ -1,0 +1,48 @@
+Return-Path: <alerts@kestre1bank.example>
+Received: from kestre1bank.example (kestre1bank.example [203.0.113.77])
+	by mx.inbox.example with ESMTPS id 9C3D41
+	for <asha@inbox.example>; Wed, 02 Dec 2026 23:41:05 +0530
+Authentication-Results: mx.inbox.example;
+	spf=fail smtp.mailfrom=kestre1bank.example;
+	dkim=none;
+	dmarc=fail header.from=kestre1bank.example
+Authentication-Results: mx.kestrelbank.example;
+	spf=pass smtp.mailfrom=kestrelbank.example;
+	dkim=pass header.d=kestrelbank.example;
+	dmarc=pass header.from=kestrelbank.example
+From: "Kestrel Bank Security" <security@kestre1bank.example>
+To: Asha <asha@inbox.example>
+Reply-To: kestrel.helpdesk@freemail.test
+Subject: Action required: your account will be suspended
+Date: Wed, 02 Dec 2026 23:40:58 +0530
+Message-ID: <a81c-2290@kestre1bank.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="workora-practice-1"
+
+--workora-practice-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear Customer,
+
+We noticed unusual sign-in activity on your account. Your account will be suspended
+within 24 hours unless you verify your account.
+
+Open https://www.kestrelbank.example/verify and enter your password and the OTP we send
+you, so we know it is you.
+
+Kestrel Bank Security Team
+
+--workora-practice-1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<html><body>
+<p>Dear Customer,</p>
+<p>We noticed unusual sign-in activity on your account. Your account will be suspended within 24 hours unless you verify your account.</p>
+<p>Open <a href="http://kestre1bank.example/login">https://www.kestrelbank.example/verify</a> and enter your password and the OTP we send you, so we know it is you.</p>
+<p>Kestrel Bank Security Team</p>
+</body></html>
+
+--workora-practice-1--

@@ -1,0 +1,30 @@
+Return-Path: <exams@university.example>
+Received: from smtp.university.example (smtp.university.example [192.0.2.40])
+	by mx.inbox.example with ESMTPS id C1D2E3
+	for <asha@inbox.example>; Fri, 04 Dec 2026 16:20:00 +0530
+Authentication-Results: mx.inbox.example;
+	spf=pass smtp.mailfrom=university.example;
+	dkim=pass header.d=university.example;
+	dmarc=pass header.from=university.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=university.example; s=campus;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: Greenfield University Exams <exams@university.example>
+To: Asha <asha@inbox.example>
+Subject: Exam timetable for December
+Date: Fri, 04 Dec 2026 16:19:52 +0530
+Message-ID: <exams-dec-2026@university.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dear students,
+
+The December exam timetable is now on the student portal:
+https://portal.university.example/exams
+
+Exams begin on 14 December. Please check your hall ticket by 10 December.
+
+Examinations Office
+Greenfield University

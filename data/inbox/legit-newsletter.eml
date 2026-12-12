@@ -1,0 +1,42 @@
+Return-Path: <bounces@mailer.parcelo.example>
+Received: from mailer.parcelo.example (mailer.parcelo.example [198.51.100.31])
+	by mx.inbox.example with ESMTPS id A9B8C7
+	for <asha@inbox.example>; Sat, 05 Dec 2026 09:00:12 +0530
+Authentication-Results: mx.inbox.example;
+	spf=pass smtp.mailfrom=mailer.parcelo.example;
+	dkim=pass header.d=parcelo.example;
+	dmarc=pass header.from=parcelo.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=parcelo.example; s=news;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: Parcelo News <news@parcelo.example>
+To: Asha <asha@inbox.example>
+Subject: Sunday deliveries come to 40 more cities
+Date: Sat, 05 Dec 2026 09:00:05 +0530
+Message-ID: <news-2026-12@parcelo.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="workora-practice-1"
+
+--workora-practice-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This month at Parcelo: Sunday deliveries now reach 40 more cities.
+
+Read more: https://links.parcelo.example/r/8812
+
+Unsubscribe: https://www.parcelo.example/unsubscribe
+
+--workora-practice-1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<html><body>
+<p>This month at Parcelo: Sunday deliveries now reach 40 more cities.</p>
+<p><a href="https://links.parcelo.example/r/8812">Read more</a></p>
+<p><a href="https://www.parcelo.example/unsubscribe">Unsubscribe</a></p>
+</body></html>
+
+--workora-practice-1--

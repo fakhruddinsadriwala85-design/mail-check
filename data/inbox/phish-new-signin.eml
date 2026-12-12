@@ -1,0 +1,42 @@
+Return-Path: <alerts@secure-login.test>
+Received: from mail.secure-login.test (mail.secure-login.test [203.0.113.9])
+	by mx.inbox.example with ESMTPS id F1A2B3
+	for <asha@inbox.example>; Sun, 06 Dec 2026 21:30:00 +0530
+Authentication-Results: mx.inbox.example;
+	spf=pass smtp.mailfrom=secure-login.test;
+	dkim=pass header.d=secure-login.test;
+	dmarc=pass header.from=kestrelbank.example.secure-login.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=secure-login.test; s=k1;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: "Kestrel Bank" <alerts@kestrelbank.example.secure-login.test>
+To: Asha <asha@inbox.example>
+Subject: <b>New sign-in</b> to your account
+Date: Sun, 06 Dec 2026 21:29:51 +0530
+Message-ID: <signin-4411@secure-login.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="workora-practice-1"
+
+--workora-practice-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+We noticed a new sign-in to your Kestrel Bank account from a device in Chennai.
+
+If this was not you, secure your account now: https://xn--kstrelbank-ksi.example/secure
+
+Kestrel Bank
+
+--workora-practice-1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<html><body>
+<p>We noticed a new sign-in to your Kestrel Bank account from a device in Chennai.</p>
+<p>If this was not you, <a href="https://xn--kstrelbank-ksi.example/secure">secure your account now</a>.</p>
+<p>Kestrel Bank</p>
+</body></html>
+
+--workora-practice-1--

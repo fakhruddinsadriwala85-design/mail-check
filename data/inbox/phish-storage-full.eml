@@ -1,0 +1,46 @@
+Return-Path: <no-reply@cloudvault-support.test>
+Received: from mail.cloudvault-support.test (mail.cloudvault-support.test [203.0.113.120])
+	by mx.inbox.example with ESMTPS id E7A8B9
+	for <asha@inbox.example>; Mon, 07 Dec 2026 06:45:10 +0530
+Authentication-Results: mx.inbox.example;
+	spf=pass smtp.mailfrom=cloudvault-support.test;
+	dkim=fail header.d=cloudvault-support.test;
+	dmarc=fail header.from=cloudvault-support.test
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=cloudvault-support.test; s=s1;
+	h=from:to:subject:date:message-id;
+	bh=UHJhY3RpY2UgZW1haWwgZm9yIGEgV29ya29yYSB0YXNrIGtpdA==;
+	b=VGhpcyBpcyBub3QgYSByZWFsIHNpZ25hdHVyZTsgaXQgaXMgcGFydCBvZiBhIHByYWN0aWNlIGtpdC4=
+From: "CloudVault" <no-reply@cloudvault-support.test>
+To: Asha <asha@inbox.example>
+Subject: Storage full: your files will be deleted
+Date: Mon, 07 Dec 2026 06:45:02 +0530
+Message-ID: <full-77@cloudvault-support.test>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="workora-practice-1"
+
+--workora-practice-1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello,
+
+Your CloudVault storage is full. New uploads will be lost, and your oldest files will be
+deleted in 48 hours.
+
+Upgrade free: https://tinylink.example/cv-upgrade
+
+The CloudVault Team
+
+--workora-practice-1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<html><body>
+<p>Hello,</p>
+<p>Your CloudVault storage is full. New uploads will be lost, and your oldest files will be deleted in 48 hours.</p>
+<p>Upgrade free: <a href="https://tinylink.example/cv-upgrade">https://tinylink.example/cv-upgrade</a></p>
+<p>The CloudVault Team</p>
+</body></html>
+
+--workora-practice-1--

@@ -1,0 +1,3 @@
+I would report all six phishing emails because they contain suspicious signs such as look-alike domains, suspicious links, urgent messages, requests for sensitive information or payment, and unexpected attachments. These emails pretend to come from trusted organizations and should not be trusted.
+
+The look-alike domain sign convinced me most because a fake sender can pretend to be a trusted bank. One thing Mail Check may miss is a new phishing technique that uses an unknown domain or different wording. A low risk score does not always mean an email is completely safe.
